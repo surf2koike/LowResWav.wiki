@@ -4,7 +4,8 @@ Welcome to the LowResWav wiki!
 ![](https://github.com/surf2koike/LowResWav/wiki/img/How_LowResWav_works.png)
 
 ## What is LowResWav?
-- This software creates linear PCM .wav files with lower resolution (bit-depth) from a source .wav file by cutting less significant bits.
+- This software creates linear PCM .wav files with lower resolution (bit-depth) from a source .wav file.
+- It's internal logic for signal processing is just to cut information of less significant bits. Any techniques to preserve original sound quality such as dithering or noise shaping aren't used. 
 
 ## How to install
 - put lowreswav.py file onto your computer which can run python3
@@ -33,7 +34,7 @@ music24bit_08.wav (8bit)
 
 `$ sox original_music.flac audition_track.wav fade t 0 60 5`
 
-2. create lower resolution .wav files
+2. create lower resolution .wav files by this software
 
 `$ python3 lowreswav.py audition_track.wav`
 
