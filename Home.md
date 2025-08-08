@@ -27,7 +27,7 @@ music24bit_09.wav (9bit)
 music24bit_08.wav (8bit)
 ```
 ## A sample use case for audiophiles
-1. create a 60 sec .wav file from your favorite music in a flac format using [SoX(Sound eXchange](https://sourceforge.net/projects/sox/)   
+1. create a 60 sec .wav file from your favorite music in a flac format using [SoX(Sound eXchange)](https://sourceforge.net/projects/sox/)   
 
 `$ sox original_music.flac audition_track.wav fade t 0 60 5`
 
