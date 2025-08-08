@@ -1,8 +1,8 @@
 # LowResWav
 Welcome to the LowResWav wiki!
 
-## What this software provides
-- This software creates linear PCM .wav files with lower resolution from a source .wav file by cutting less significant bits.
+## What is LowResWav?
+- This software creates linear PCM .wav files with lower resolution (bit-depth) from a source .wav file by cutting less significant bits.
 - These files can be used for checking the quality of user's audio system and user's hearing ability.
 
 ## How to install
@@ -12,23 +12,23 @@ Welcome to the LowResWav wiki!
 `$ pip install wavio`
 
 ## How to use
-- usage
+- Usage
 
-`$ python3 lowreswav.py musicfile.wav`
+`$ python3 lowreswav.py music24bit.wav`
 
-- results
+- Results
 
 Lower resolution .wav files (from original resolution to 8) are created in the same directory where the source file is located.
 ```
-$ python3 lowreswav.py musicfile.wav
-musicfile_24.wav (24bit-equivalent resolution)
-musicfile_23.wav (23bit-equivalent resolution)
+$ python3 lowreswav.py music24bit.wav
+music24bit_24.wav (24bit)
+music24bit_23.wav (23bit)
 :
-musicfile_09.wav (9bit-equivalent resolution)
-musicfile_08.wav (8bit-equivalent resolution)
+music24bit_09.wav (9bit)
+music24bit_08.wav (8bit)
 ```
 
-- caution
+- Notes
 
 This software supports only linear PCM .wav files (16bit or 24bit) with WAVEFORMATEX structure.
 
