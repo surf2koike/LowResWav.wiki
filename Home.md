@@ -1,5 +1,6 @@
 # LowResWav
 Welcome to the LowResWav wiki!
+![](https://github.com/surf2koike/LowResWav/wiki/img/How_LowResWav_works.png)
 
 ## What is LowResWav?
 - This software creates linear PCM .wav files with lower resolution (bit-depth) from a source .wav file by cutting less significant bits.
